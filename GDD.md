@@ -47,7 +47,7 @@ public class Column {
 }
 public class Fragment {
 	int fragmentType;//0: horizontal;1:vertical
-	Condition condition;
+	List<Condition>condition;
 	List<String>tableList;
 	int siteId;
 	Statics statics;
