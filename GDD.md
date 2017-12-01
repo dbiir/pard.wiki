@@ -1,5 +1,5 @@
 # GDD
-GDD is the global data dictionary,which controls the base information for the whole distributed database. Then we design the GDD structure just as follows.
+GDD is the global data dictionary,which controls the meta information for the whole distributed database. Then we design the GDD structure just as follows.
 ```
 public class GDD {
 	HashMap<Integer,Site>siteList;
