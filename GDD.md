@@ -42,7 +42,7 @@ public class Column {
 	int dataType;
 	String columnName;
 	int len;
-	int hasIndex;//0:none ;1:hashindex;2:btreeindex;3:others
+	int index;//0:none; 1:hashindex; 2:btreeindex; 3:others
 	boolean isKey;
 }
 public class Fragment {
