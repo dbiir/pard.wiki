@@ -77,5 +77,7 @@ public class User {
 ```
 
 ### Interfaces
-+ `List<String> listTables(Session session, String db, String tblPrefix)`
-+ `List<String> listTables(Session session, String db)`
++ `List<String> listTables(String db, String tblPrefix)`
++ `List<String> listTables(String db)`
++ `int createSchema(String schemaName)`
++ `int createTable(Table tableHandle)`
