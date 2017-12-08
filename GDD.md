@@ -2,9 +2,9 @@
 GDD is the global data dictionary,which controls the meta information for the whole distributed database. Then we design the GDD structure just as follows.
 ```
 public class GDD {
-	HashMap<Integer,Site>siteList;
-	HashMap<Integer,Schema>schemaList;
-	HashMap<Integer,User>userList;
+	HashMap<String,Site>siteList;
+	HashMap<String,Schema>schemaList;
+	HashMap<String,User>userList;
 }
 
 public class Site {
@@ -33,7 +33,7 @@ public class Table {
 	HashMap<String,Column>columns;
 	List<Fragment>fragment;
 	List<Privilege>userList;
-	boolean isFragment;
+	int isFragment;
 	Statics statics;
 }
 
@@ -48,7 +48,7 @@ public class Column {
 public class Fragment {
 	int fragmentType;//0: horizontal;1:vertical
 	List<Condition>condition;
-	List<String>tableList;
+	Table subTable
 	int siteId;
 	Statics statics;
 }
